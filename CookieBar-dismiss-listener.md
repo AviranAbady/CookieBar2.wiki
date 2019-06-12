@@ -17,13 +17,13 @@ CookieBar.build(this@MainActivity)
    .setIcon(R.drawable.icon)
    .setDuration(3000)
    .setCookieListener { dismissType ->
-       var desc = ""
-       when (dismissType) {
+       var desc = when (dismissType) {
            DismissType.DURATION_COMPLETE -> desc = "Cookie display duration completed"
            DismissType.USER_DISMISS -> desc = "Cookie dismissed by user"
            DismissType.USER_ACTION_CLICK -> desc = "Cookie dismissed by action click"
            DismissType.PROGRAMMATIC_DISMISS -> desc = "Cookie dismissed programmatically"
            DismissType.REPLACE_DISMISS -> desc = "Replaced by new cookie"
+           else -> ""
        }
 
        Toast.makeText(this@MainActivity, desc, Toast.LENGTH_LONG).show()
