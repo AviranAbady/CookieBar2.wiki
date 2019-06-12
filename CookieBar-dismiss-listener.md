@@ -1,4 +1,4 @@
-As of version 1.1.3 you can set a `CookieBarDismissListener ` when building a new `cookie`. The listener will notify when the cookie is dismissed, the callback will include the dismiss type.
+As of version 1.1.3 you can set a `CookieBarDismissListener ` when building a new `cookie`. The listener will notify you when the cookie is dismissed, the callback will include the dismiss type.
 
 Dismiss types are as follows:
 
