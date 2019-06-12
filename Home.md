@@ -1,1 +1,1 @@
-Welcome to the CookieBar2 wiki!
+[Setting up a cookie dismiss listener](https://github.com/AviranAbady/CookieBar2/wiki/CookieBar-dismiss-listener)
