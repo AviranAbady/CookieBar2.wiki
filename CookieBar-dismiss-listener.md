@@ -35,7 +35,7 @@ CookieBar.build(this@MainActivity)
 ```java
 CookieBar.build(MainActivity.this)
     .setTitle("Title")
-    .setMessage("Message")
+    .setMessage("Your message!")
     .setIcon(R.drawable.icon)
     .setDuration(3000)
     .setCookieListener(new CookieBarDismissListener() {
@@ -62,5 +62,5 @@ CookieBar.build(MainActivity.this)
             Toast.makeText(MainActivity.this, desc, Toast.LENGTH_LONG).show();
         }
     })
-.show();
+    .show();
 ```
