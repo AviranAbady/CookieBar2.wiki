@@ -19,11 +19,11 @@ CookieBar.build(this@MainActivity)
    .setCookieListener { dismissType ->
        var desc = ""
        when (dismissType) {
-           CookieBarDismissListener.DismissType.DURATION_COMPLETE -> desc = "Cookie display duration completed"
-           CookieBarDismissListener.DismissType.USER_DISMISS -> desc = "Cookie dismissed by user"
-           CookieBarDismissListener.DismissType.USER_ACTION_CLICK -> desc = "Cookie dismissed by action click"
-           CookieBarDismissListener.DismissType.PROGRAMMATIC_DISMISS -> desc = "Cookie dismissed programmatically"
-           CookieBarDismissListener.DismissType.REPLACE_DISMISS -> desc = "Replaced by new cookie"
+           DismissType.DURATION_COMPLETE -> desc = "Cookie display duration completed"
+           DismissType.USER_DISMISS -> desc = "Cookie dismissed by user"
+           DismissType.USER_ACTION_CLICK -> desc = "Cookie dismissed by action click"
+           DismissType.PROGRAMMATIC_DISMISS -> desc = "Cookie dismissed programmatically"
+           DismissType.REPLACE_DISMISS -> desc = "Replaced by new cookie"
        }
 
        Toast.makeText(this@MainActivity, desc, Toast.LENGTH_LONG).show()
