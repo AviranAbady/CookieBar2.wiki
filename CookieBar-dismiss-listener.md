@@ -12,26 +12,23 @@ Dismiss types are as follows:
 
 ```kotlin
 CookieBar.build(this@MainActivity)
-    .setTitle("Title")
-    .setMessage("Message")
-    .setIcon(R.drawable.icon)
-    .setDuration(3000)
-    .setCookieListener(object : CookieBarDismissListener() {
+   .setTitle("Title")
+   .setMessage("Your message!")
+   .setIcon(R.drawable.icon)
+   .setDuration(3000)
+   .setCookieListener { dismissType ->
+       var desc = ""
+       when (dismissType) {
+           CookieBarDismissListener.DismissType.DURATION_COMPLETE -> desc = "Cookie display duration completed"
+           CookieBarDismissListener.DismissType.USER_DISMISS -> desc = "Cookie dismissed by user"
+           CookieBarDismissListener.DismissType.USER_ACTION_CLICK -> desc = "Cookie dismissed by action click"
+           CookieBarDismissListener.DismissType.PROGRAMMATIC_DISMISS -> desc = "Cookie dismissed programmatically"
+           CookieBarDismissListener.DismissType.REPLACE_DISMISS -> desc = "Replaced by new cookie"
+       }
 
-        fun onDismiss(dismissType: Int) {
-            var desc = ""
-            when (dismissType) {
-                DismissType.DURATION_COMPLETE -> desc = "Cookie display duration completed"
-                DismissType.USER_DISMISS -> desc = "Cookie dismissed by user"
-                DismissType.USER_ACTION_CLICK -> desc = "Cookie dismissed by action click"
-                DismissType.PROGRAMMATIC_DISMISS -> desc = "Cookie dismissed programmatically"
-                DismissType.REPLACE_DISMISS -> desc = "Replaced by new cookie"
-            }
-
-            Toast.makeText(this@MainActivity, desc, Toast.LENGTH_LONG).show()
-        }
-    })
-    .show()
+       Toast.makeText(this@MainActivity, desc, Toast.LENGTH_LONG).show()
+   }
+   .show()
 ```
 
 ### Java code
