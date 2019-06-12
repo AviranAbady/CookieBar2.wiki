@@ -18,11 +18,11 @@ CookieBar.build(this@MainActivity)
    .setDuration(3000)
    .setCookieListener { dismissType ->
        var desc = when (dismissType) {
-           DismissType.DURATION_COMPLETE -> desc = "Cookie display duration completed"
-           DismissType.USER_DISMISS -> desc = "Cookie dismissed by user"
-           DismissType.USER_ACTION_CLICK -> desc = "Cookie dismissed by action click"
-           DismissType.PROGRAMMATIC_DISMISS -> desc = "Cookie dismissed programmatically"
-           DismissType.REPLACE_DISMISS -> desc = "Replaced by new cookie"
+           DismissType.DURATION_COMPLETE -> "Cookie display duration completed"
+           DismissType.USER_DISMISS -> "Cookie dismissed by user"
+           DismissType.USER_ACTION_CLICK -> "Cookie dismissed by action click"
+           DismissType.PROGRAMMATIC_DISMISS -> "Cookie dismissed programmatically"
+           DismissType.REPLACE_DISMISS -> "Replaced by new cookie"
            else -> ""
        }
 
